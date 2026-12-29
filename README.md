@@ -152,7 +152,7 @@ conan create . --version=latest
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) for details.
+See [`CONTRIBUTING.md`](https://github.com/libhal/.github/blob/main/CONTRIBUTING.md) for details.
 
 ## Future Considerations
 
